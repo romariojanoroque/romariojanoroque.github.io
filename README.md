@@ -19,3 +19,6 @@ Portafolio técnico enfocado en **Ciberseguridad Ofensiva (Pentesting)**, desarr
 ## 📫 Contacto
 
 * **GitHub:** [@romariojanoroque](https://github.com)
+
+
+* 📊 [Teoría de Grafos y Algoritmos (MIT 6.042J / 6.006)] https://github.com/romariojanoroque/romariojanoroque.github.io/blob/main/resumen_grafos_y_algoritmos.md
